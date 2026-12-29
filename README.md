@@ -2,7 +2,7 @@
 
 I'm a software engineer. I take products from idea to launch: I decide what to build, design how it works, and ship it.
 
-I work mostly on the backend with Java and Spring Boot, and I use JavaScript on the web. AI coding agents write much of my code now, so I spend my time on the thinking.
+I work mostly on the backend with Java and Spring Boot, and I use JavaScript on the web. I use AI tools to move faster, and I own the design and the decisions behind what I ship.
 
 Based in Noida, India. **Open to remote software engineering roles.**
 
