@@ -2,7 +2,7 @@
 
 I build products end to end: idea, design, code, launch. I started with Java and Spring Boot, and now I direct AI coding agents to ship faster.
 
-Based in Noida, India. Final semester of my MCA. **Open to remote software engineering roles.**
+Based in Noida, India. **Open to remote software engineering roles.**
 
 ### What I'm building
 
