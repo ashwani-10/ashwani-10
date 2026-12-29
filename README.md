@@ -1,3 +1,5 @@
+<img src="header.svg" width="100%" alt="Ashwani. while (true) { think(); build(); ship(); }">
+
 # Ashwani Kumar
 
 I'm a software engineer. I take products from idea to launch: I decide what to build, design how it works, and ship it.
